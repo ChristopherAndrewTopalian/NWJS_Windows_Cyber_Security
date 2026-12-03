@@ -1,11 +1,11 @@
 {
-    "name": "catopalian-nwjs-cyber-security",
+    "name": "nwjs-windows-cyber-security",
     "version": "1.0.0",
     "description": "Protection begins with knowledge of what is happening!",
     "main": "index.html",
     "window":
     {
-        "title": "CATopalian NWJS Cyber Security",
+        "title": "NWJS Windows Cyber Security",
         "icon": "src/media/textures/icons/catopalian_true_si.png",
         "width": 450,
         "height": 350,
