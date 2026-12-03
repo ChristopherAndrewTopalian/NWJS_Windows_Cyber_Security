@@ -4,7 +4,7 @@ function makeInterface()
 {
     let theTitle = ce('a');
     theTitle.id = 'theTitle';
-    theTitle.href = 'https://github.com/ChristopherAndrewTopalian/NWJS_Windows/Cyber_Security';
+    theTitle.href = 'https://github.com/ChristopherAndrewTopalian/NWJS_Windows_Cyber_Security';
     theTitle.target = '_blank';
     theTitle.textContent = 'NWJS Windows Cyber Security';
     theTitle.style.fontSize = '15px';
