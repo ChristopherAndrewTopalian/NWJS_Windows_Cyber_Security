@@ -1,5 +1,5 @@
 # CATopalian NWJS Windows Cyber Security
-This tutorial series teaches cyber secrity on Windows using Node.js and NW.js
+This tutorial series teaches cyber security on Windows using Node.js and NW.js
 
 ---
 
